@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TailGuard — Solana Long-Tail Risk Agent</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🦎 TailGuard</h1><p>An autonomous risk agent for Solana's long tail. It scans hundreds of Solana-ecosystem tokens with live
+<a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">CoinGecko API</a> data, scores risk vs opportunity
+with transparent rules, and logs its decision. It never trades — it tells you what to research and what to avoid.</p></header>
+
+<section class="card" id="decision"><h2>Agent decision log</h2><div id="decisionBody">Scanning live CoinGecko data…</div></section>
+
+<section class="card"><h2>Wallet risk scan <span class="sub">Solana mainnet RPC + CoinGecko mint pricing</span></h2>
+<form id="walletForm"><input id="walletInput" placeholder="Paste a Solana wallet address" size="48">
+<button>Scan wallet</button></form><div id="walletBody"></div></section>
+
+<section class="card"><h2>Long-tail board <span class="sub" id="boardMeta"></span></h2>
+<div class="filters"><button data-f="ALL" class="on">All</button><button data-f="RESEARCH">Research</button>
+<button data-f="WATCH">Watch</button><button data-f="CAUTION">Caution</button><button data-f="AVOID">Avoid</button>
+<input id="q" placeholder="Filter symbol…"></div>
+<table><thead><tr><th>Token</th><th>Price</th><th>Mkt cap</th><th>24h vol</th><th>24h %</th>
+<th>Vol/Mcap</th><th>Risk</th><th>Opp.</th><th>Verdict</th><th>Why</th></tr></thead><tbody id="rows"></tbody></table></section>
+
+<footer>Data by <a href="https://www.coingecko.com" target="_blank" rel="noreferrer">CoinGecko</a> ·
+Solana reads via public JSON-RPC · Scores are heuristics, not financial advice.</footer>
+<script src="app.js"></script></body></html>

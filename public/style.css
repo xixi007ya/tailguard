@@ -1,0 +1,15 @@
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#0b0f14;color:#e6edf3;padding:24px;max-width:1180px;margin-inline:auto}
+a{color:#7ee787}h1{margin:0;font-size:34px}header p{color:#9fb0c0;max-width:820px}
+.card{background:#111820;border:1px solid #22303f;border-radius:14px;padding:18px;margin:18px 0}
+h2{margin:0 0 12px;font-size:19px}.sub{font-size:12px;color:#8b9bab;font-weight:400}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:7px 8px;text-align:right;border-bottom:1px solid #1c2836}
+th:first-child,td:first-child,td:last-child{text-align:left}td:last-child{color:#9fb0c0;max-width:300px}
+.badge{padding:2px 8px;border-radius:99px;font-weight:700;font-size:11px}
+.RESEARCH{background:#123d22;color:#7ee787}.WATCH{background:#14324d;color:#79c0ff}
+.CAUTION{background:#4d3a10;color:#e3b341}.AVOID{background:#4d1717;color:#ff7b72}
+input,button{background:#0b0f14;color:#e6edf3;border:1px solid #2b3c4f;border-radius:8px;padding:8px 12px}
+button{cursor:pointer}button.on{background:#1d4d2b}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.meter{height:6px;background:#22303f;border-radius:99px;overflow:hidden;width:70px;display:inline-block;vertical-align:middle}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,#7ee787,#e3b341,#ff7b72)}
+footer{color:#8b9bab;font-size:13px;padding:12px 0 32px}.err{color:#ff7b72}
